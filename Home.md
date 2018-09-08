@@ -10,3 +10,6 @@ http://www.91porn.pet/
 
 地址找回邮件：
 **91dzdz@gmail.com**
+
+备用域名1 ：
+992ppp.com
